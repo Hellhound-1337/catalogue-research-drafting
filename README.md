@@ -14,6 +14,24 @@ Open the printed loopback URL and stop with Ctrl+C.
 
 Compare two bundled fictional catalogue excerpts and inspect a local draft; no submissions or credentials are needed.
 
+## Make a recommendation inspectable before drafting
+
+The input is an operator-provided excerpt, not arbitrary website access. The browser route can project approved text into a constrained inert representation; the comparison retains source labels and captures what was actually shown. Draft preview and local confirmation are separate steps. Compared with immediately submitting the “best” option, this scope lets a reviewer trace a product claim to its wording without granting access to a supplier account.
+
+The fictional comparison reproduced the 11-minute and 13-minute claims with zero outside browser requests. The separate approved USGS feed read yielded 10 records and does not demonstrate general-site browsing or buying. A defensible next evaluation would use more approved passages with missing terms and contradictory claims, scoring whether the draft keeps the qualifications attached rather than selecting an attractive number.
+
+**Reproduce:** At the Python 3.12 checkout root run `python3.12 -B a09.py workspace --port 0`. Open the printed local address, compare the two bundled fictional excerpts, and inspect the draft and source lines before confirming locally. Stop with Ctrl+C. No browser automation package is required for the ordinary demo; optional attended Playwright tooling is separate.
+
+## Checkout map
+
+- [a09.py](a09.py)
+
+## Visual evidence
+
+No screenshot is bundled with this review snapshot. The professional case study retains the existing labeled visual evidence.
+
 [Professional case study: decisions, findings and limits](https://app.notion.com/p/43298b9d18098174b0bfd1f704e67c62)
 
-Private review copy. No public license is granted. No credentials, commercial model or original engineering history is included.
+## Sources and redistribution
+
+Private review snapshot; no public distribution license is granted here.
