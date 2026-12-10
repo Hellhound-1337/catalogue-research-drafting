@@ -1,0 +1,3 @@
+{"schema":"fictional-catalogue-v1","vendor":"mallow","as_of":"2026-01-09","offers":[
+{"id":"binder-b","item":"paper-binder","unit":"pack","pack_count":4,"currency":"USD","price_cents":765,"quote":"Four paper binders, display ask USD 7.65."},
+{"id":"binder-ca","item":"paper-binder","unit":"pack","pack_count":4,"currency":"CAD","price_cents":700,"quote":"Four paper binders, display ask CAD 7.00."}]}

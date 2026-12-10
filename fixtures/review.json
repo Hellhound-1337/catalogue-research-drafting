@@ -1,0 +1,15 @@
+{
+  "schema": "a09-local-review-plan-v1",
+  "purpose": "Fictional monthly classroom inventory research",
+  "item": "paper-binder",
+  "currency": "USD",
+  "unit": "pack",
+  "pack_count": 4,
+  "notes": [
+    {
+      "source_sha256": "c58035e19597a47c919dd6330b65c237b60085d0fc57353afe521997030e60f9",
+      "offer_id": "binder-b",
+      "text": "Capture is a displayed ask; availability is unverified."
+    }
+  ]
+}

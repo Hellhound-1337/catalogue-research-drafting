@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A09 · Catalogue evidence notebook</title>
+<style>
+:root{color-scheme:light}body{font:1rem/1.54 system-ui;margin:0;color:#172842;background:#f2f6fb}
+main{max-width:68rem;margin:auto;padding:clamp(1rem,3vw,2rem)}
+h1,h2,p{margin:.3rem 0 .6rem}header p{max-width:65ch}section{background:white;border:1px solid #a8b9c8;
+border-radius:.55rem;margin:.8rem 0;padding:1rem}button,select{font:inherit;padding:.45rem .6rem;border-radius:.3rem}
+button{background:#184779;color:white;border:1px solid #17395a}button[disabled]{background:#dbe7f1;color:#354458}
+:focus-visible{outline:3px solid #1578a4;outline-offset:3px}th,td{padding:.55rem;border-bottom:1px solid #bccbd5;text-align:left}
+.table-wrap{overflow:auto}pre,code{white-space:pre-wrap;overflow-wrap:anywhere}.controls{display:flex;gap:.7rem;align-items:center;flex-wrap:wrap}
+[role=status]{color:#1e4a73}
+</style>
+<main><header><h1>Catalogue evidence notebook</h1><p>Read-only fictional research from an explicit local page plan. No accounts, links, checkout, payments or external messages.</p></header>
+<section><h2>Capture plan</h2><p id="inventory"></p><div class="controls">
+<button id="run" type="button">Read approved pages</button><label for="item">Compare equivalent packs</label>
+<select id="item" disabled><option value="">No captured packs</option></select></div>
+<p id="status" role="status">No captures yet.</p></section>
+<section><h2>Verified comparison</h2><div class="table-wrap"><table>
+<caption>Fictional USD pack observations, selected group only</caption>
+<thead><tr><th scope="col">Vendor</th><th scope="col">Pack</th><th scope="col">USD per pack</th><th scope="col">Evidence page and line</th></tr></thead>
+<tbody id="results"></tbody></table></div></section>
+<section><h2>Local research draft</h2>
+<button id="draft" type="button" disabled>Prepare local evidence memo</button>
+<p id="summary" aria-live="polite">No memo prepared.</p><details id="machine" hidden><summary>View machine-readable evidence</summary><pre id="memo"></pre></details></section>
+<noscript><p>Browser scripting is necessary to verify and compare local pages; no actions were taken.</p></noscript>
+</main><script>__A09_SCRIPT__</script></html>

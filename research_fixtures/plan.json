@@ -1,0 +1,15 @@
+{
+  "schema": "a09-fictional-catalogue-capture-v1",
+  "fictional": true,
+  "currency": "USD",
+  "pages": [
+    {
+      "id": "cedar",
+      "file": "cedar.html"
+    },
+    {
+      "id": "maple",
+      "file": "maple.html"
+    }
+  ]
+}
