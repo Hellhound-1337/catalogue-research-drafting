@@ -1,36 +1,26 @@
 # Catalogue Research and Drafting
 
-Compare allowed source excerpts and prepare a reviewable local draft without submitting it.
+One supplier quotes eleven minutes for setup. Another quotes thirteen. Check where each clock starts before you put the two-minute difference in a recommendation.
 
 ## Run locally
 
-Use Python 3.12 and the standard library. Run from this directory. 
+Use Python 3.12 and the standard library. From the repository root, run
 
     python3.12 -B a09.py workspace --port 0
 
-Open the printed loopback URL and stop with Ctrl+C.
+Open the printed local address and compare the two fictional catalogue excerpts. Trace each time back to its source before previewing and confirming the local draft. Stop with Ctrl+C. No supplier account or browser automation package is required.
 
-## Demonstration
+## Where the comparison stops
 
-Compare two bundled fictional catalogue excerpts and inspect a local draft; no submissions or credentials are needed.
+The test reproduced both claims without making an external browser request. It measured the wording of the offers, not actual setup performance. The draft stays local and nothing is submitted.
 
-## Make a recommendation inspectable before drafting
+An optional Playwright view displays a fixed copy of approved text. A separate, authorized USGS feed check returned ten records. That check covered a single feed and says nothing about arbitrary website navigation or purchasing.
 
-The input is an operator-provided excerpt, not arbitrary website access. The browser route can project approved text into a constrained inert representation; the comparison retains source labels and captures what was actually shown. Draft preview and local confirmation are separate steps. Compared with immediately submitting the “best” option, this scope lets a reviewer trace a product claim to its wording without granting access to a supplier account.
-
-The fictional comparison reproduced the 11-minute and 13-minute claims with zero outside browser requests. The separate approved USGS feed read yielded 10 records and does not demonstrate general-site browsing or buying. A defensible next evaluation would use more approved passages with missing terms and contradictory claims, scoring whether the draft keeps the qualifications attached rather than selecting an attractive number.
-
-**Reproduce:** At the Python 3.12 checkout root run `python3.12 -B a09.py workspace --port 0`. Open the printed local address, compare the two bundled fictional excerpts, and inspect the draft and source lines before confirming locally. Stop with Ctrl+C. No browser automation package is required for the ordinary demo; optional attended Playwright tooling is separate.
-
-## Checkout map
+## Source files
 
 - [a09.py](a09.py)
 
-## Visual evidence
-
-No screenshot is bundled with this review snapshot. The professional case study retains the existing labeled visual evidence.
-
-[Professional case study: decisions, findings and limits](https://app.notion.com/p/43298b9d18098174b0bfd1f704e67c62)
+[View the case study in Notion (access required)](https://app.notion.com/p/43298b9d18098174b0bfd1f704e67c62)
 
 ## Sources and redistribution
 
