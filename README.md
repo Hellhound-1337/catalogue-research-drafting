@@ -26,9 +26,7 @@ The fictional comparison reproduced the 11-minute and 13-minute claims with zero
 
 - [a09.py](a09.py)
 
-## Visual evidence
-
-No screenshot is bundled with this review snapshot. The professional case study retains the existing labeled visual evidence.
+## Case study
 
 [Professional case study: decisions, findings and limits](https://app.notion.com/p/43298b9d18098174b0bfd1f704e67c62)
 
