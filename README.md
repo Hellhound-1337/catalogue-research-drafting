@@ -1,6 +1,6 @@
 # Catalogue Research and Drafting
 
-Compare allowed source excerpts and prepare a reviewable local draft without submitting it.
+Good research leaves a trail a reader can follow. Compare authorized source excerpts and prepare a reviewable local draft without submitting it.
 
 ## Run locally
 
@@ -28,8 +28,8 @@ The fictional comparison reproduced the 11-minute and 13-minute claims with zero
 
 ## Case study
 
-[Professional case study: decisions, findings and limits](https://app.notion.com/p/43298b9d18098174b0bfd1f704e67c62)
+[Portfolio case index](https://app.notion.com/p/43d98b9d1809817ba545c5c5d28013b0)
 
 ## Sources and redistribution
 
-Private review snapshot; no public distribution license is granted here.
+Portfolio demonstration. Copyright remains with the author; no public reuse license has been granted. See source notices for third-party data.
